@@ -1,6 +1,6 @@
 # Architecture
 
-How the piece fits and the rules it follows. `STATUS.md` has the current state; `DECISIONS.md` has the
+How the piece fits and the rules it follows. [`status.md`](status.md) has the current state; [`decisions.md`](decisions.md) has the
 reasoning behind the larger choices.
 
 ## Where Fnode sits
@@ -42,7 +42,7 @@ context entries (`Error.withContext`). Adapters return every error they find as 
 
 `Node.Int` is an exact `int64` on all three targets (values past 2^53 survive). `Node.Timestamp` holds the
 original ISO text, so a date stays a date and a zoneless date-time stays zoneless through a round trip. See
-`docs/fable-notes.md`.
+[`docs/fable-notes.md`](../docs/fable-notes.md).
 
 ## Tests
 

@@ -10,7 +10,7 @@
     PackageReference at the version being packed.
 
     The generated file must not sit in a folder called fable: Fable then mistakes the project reference for a packed
-    Fable package and fails to compile it (see docs/fable.md).
+    Fable package and fails to compile it (see contributing/fable-tests.md).
   -->
   <ItemGroup>
     <Content Include="@(Compile)" Pack="true" PackagePath="fable/" />

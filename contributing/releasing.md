@@ -15,4 +15,4 @@ The tag starts two GitHub Actions workflows:
 - `github-release.yml` attaches the same nupkgs to a GitHub Release.
 
 `scripts/publish.fsx` runs `dotnet test --solution`, which needs Microsoft.Testing.Platform; see "Known limits" in
-`STATUS.md` for the current state of that preflight step.
+[`status.md`](status.md) for the current state of that preflight step.

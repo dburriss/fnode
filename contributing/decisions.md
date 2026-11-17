@@ -2,7 +2,7 @@
 
 A light log of decisions that would be expensive to rediscover. Newest first. Each entry is a few lines:
 what we decided, why, what we rejected, and what would make us revisit it. It is not a design document; link
-to one when there is one. `STATUS.md` holds the current state and the Next list, and the shorter decisions
+to one when there is one. [`status.md`](status.md) holds the current state and the Next list, and the shorter decisions
 that are plain facts about the code.
 
 To add one, copy the shape below and put it at the top. Change `Status` rather than deleting an entry that is

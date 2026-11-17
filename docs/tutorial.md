@@ -98,4 +98,4 @@ failure back as an `Error` value with a code, a path and, for parse errors, a so
 ## Next
 
 - Look up a function or type in the [reference](reference.md).
-- Read why `Node` is the working form in [`ARCHITECTURE.md`](../ARCHITECTURE.md).
+- Read where the targets differ in the [Fable notes](fable-notes.md).

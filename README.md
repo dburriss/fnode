@@ -59,11 +59,11 @@ Organised by [Diataxis](https://diataxis.fr/):
 | I want to... | Go to |
 | --- | --- |
 | Learn Fnode by doing | [Read and change a YAML document](docs/tutorial.md) |
-| Get a specific job done | [Use Fnode under Fable](docs/fable.md), [Release the packages](docs/releasing.md) |
+| Get a specific job done | [Use Fnode under Fable](docs/fable.md) |
 | Look up a function or type | [Reference](docs/reference.md) |
-| Understand why it works this way | [Architecture](ARCHITECTURE.md), [Decisions](DECISIONS.md), [Fable notes](docs/fable-notes.md), [API findings](docs/api-findings.md) |
+| Understand why it works this way | [Fable notes](docs/fable-notes.md) |
 
-More: [status](STATUS.md) · [changelog](CHANGELOG.md) · [contributing](AGENTS.md)
+More: [changelog](CHANGELOG.md) · [contributing](contributing/README.md)
 
 ## License
 

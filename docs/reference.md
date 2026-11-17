@@ -125,4 +125,4 @@ an `Index` where the node is an array, and an `Index` into a `Key` where the nod
 |---|---|
 | Target frameworks | `netstandard2.0`, `net10.0` |
 | Fable | JS and Python, 5.21.0; sources ship under `fable/` in each package |
-| Versioning | One version for all three packages; see [`releasing.md`](releasing.md) |
+| Versioning | One version for all three packages; see [`contributing/releasing.md`](../contributing/releasing.md) |
