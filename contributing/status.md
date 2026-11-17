@@ -27,8 +27,6 @@ Last verified: 2026-11-17. `dotnet build Fnode.slnx -c Release` has 0 warnings, 
 
 - `Node` carries no comments.
 - Environment: Node is not installed here, so JS runs use bun. Python runs use a 3.13 venv and need network on first run.
-- The test projects use VSTest. `scripts/publish.fsx` runs `dotnet test --solution`, which needs Microsoft.Testing.Platform,
-  so its preflight test step fails until the tests move to MTP. CI uses plain `dotnet test` and works.
 
 ## Next
 
