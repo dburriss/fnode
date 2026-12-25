@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- All three packages are now compiled with `--reflectionfree`. Before, the generated `ToString` of the records and unions
+  in `Fnode.Core` used F#'s reflective `%A` printer, which pulled FSharp.Core's reflective printf into trimmed and AOT
+  images.
+
 ## [0.2.0] - 2026-11-17
 
 ### Added
